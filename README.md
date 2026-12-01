@@ -81,6 +81,8 @@ Open an issue in this repo: https://github.com/sgargventures/dexere-mcp/issues
 
 ## License
 
-The docs and metadata here are MIT licensed. See [LICENSE](LICENSE). The Dexere service is proprietary.
+The docs and metadata here are MIT licensed. See [LICENSE](LICENSE).
+
+The Dexere name, Dot Core logo and files in assets/ are trademarks of SGarg Ventures Private Limited. They are not licensed under the MIT License and may not be used without written permission. The Dexere service is proprietary.
 
 © SGarg Ventures Private Limited
