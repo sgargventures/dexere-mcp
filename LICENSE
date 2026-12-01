@@ -3,28 +3,19 @@ MIT License
 Copyright (c) 2026 SGarg Ventures Private Limited
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
-of the documentation and metadata files in this repository (the "Files"), to
-deal in the Files without restriction, including without limitation the rights
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
 to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Files, and to permit persons to whom the Files are furnished to
-do so, subject to the following conditions:
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
 The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Files.
+copies or substantial portions of the Software.
 
-THE FILES ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
 FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
 AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE FILES OR THE USE OR OTHER DEALINGS IN THE
-FILES.
-
----
-
-Trademark notice: The Dexere name, Dot Core logo and files in assets/ are trademarks of SGarg Ventures Private Limited. They are not licensed under the MIT License and may not be used without written permission. The Dexere service is proprietary.
-
-Note: This license covers only the documentation and metadata in this
-repository. The Dexere service (including mcp.dexere.ai, the Dexere apps and
-the Dexere name and logo) is proprietary software of SGarg Ventures Private
-Limited. Use of the service is governed by https://dexere.ai/terms.
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

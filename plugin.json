@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "dexere",
+  "version": "1.0.0",
+  "description": "Durable spaces with logs, docs, tasks and files that AI sessions share across clients.",
+  "author": { "name": "SGarg Ventures Private Limited", "email": "contact@sgargventures.com" },
+  "homepage": "https://dexere.ai",
+  "repository": "https://github.com/sgargventures/dexere-mcp",
+  "license": "MIT",
+  "keywords": ["memory", "mcp", "tasks", "docs", "continuity"],
+  "logo": "assets/dexere-logo.png"
+}

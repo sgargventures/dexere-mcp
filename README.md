@@ -71,8 +71,13 @@ The first call in a session is `dexere_enter_space`. It returns the space state 
 - Privacy: https://dexere.ai/privacy
 - Terms: https://dexere.ai/terms
 
+## Privacy
+
+See https://dexere.ai/privacy. Dexere stores the content you put in your spaces so that your AI sessions can continue your work. Contact: contact@sgargventures.com.
+
 ## Support
 
+Email contact@sgargventures.com or 
 Open an issue in this repo: https://github.com/sgargventures/dexere-mcp/issues
 
 ## Registry metadata
@@ -83,6 +88,6 @@ Open an issue in this repo: https://github.com/sgargventures/dexere-mcp/issues
 
 The docs and metadata here are MIT licensed. See [LICENSE](LICENSE).
 
-The Dexere name, Dot Core logo and files in assets/ are trademarks of SGarg Ventures Private Limited. They are not licensed under the MIT License and may not be used without written permission. The Dexere service is proprietary.
+The Dexere name, Dot Core logo and files in assets/ are trademarks of SGarg Ventures Private Limited. They are not licensed under the MIT License and may not be used without written permission. The Dexere service is proprietary. See [TRADEMARKS.md](TRADEMARKS.md).
 
 © SGarg Ventures Private Limited

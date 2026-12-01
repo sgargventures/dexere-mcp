@@ -1,0 +1,10 @@
+{
+  "name": "dexere",
+  "version": "1.0.0",
+  "description": "Durable spaces with logs, docs, tasks and files that AI sessions share across clients.",
+  "mcpServers": {
+    "dexere": {
+      "httpUrl": "https://mcp.dexere.ai/mcp"
+    }
+  }
+}
