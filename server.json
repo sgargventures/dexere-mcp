@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.sgargventures/dexere-mcp",
+  "title": "Dexere",
+  "description": "Durable spaces with logs, docs, tasks and files that AI sessions share across clients.",
+  "version": "1.0.0",
+  "websiteUrl": "https://dexere.ai",
+  "repository": {
+    "url": "https://github.com/sgargventures/dexere-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.dexere.ai/mcp"
+    }
+  ]
+}
